@@ -1,6 +1,8 @@
 ## Contributing
 
-Feel free to add issues or make pull requests, but for major changes please coordinate with [Mackenly Jones](https://mackenly.com).
+Feel free to add issues or make pull requests, but for major changes, please coordinate with [Mackenly Jones](https://mackenly.com).
+
+Automated AI or otherwise generated PRs or issues may be treated as spam.
 
 Please note that I charge for Multiflux and this is a **commercial project** by me (Mackenly Jones). By sending pull requests, you agree that I and my company, Tricities Media Group, can use your code changes in any commercial or private context without attribution or royalties.
 
